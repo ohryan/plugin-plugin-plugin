@@ -1,0 +1,14 @@
+{
+  "name": "wp-plugin-builder",
+  "version": "1.0.0",
+  "description": "Plugin! Plugin! Plugin! — WordPress plugin builder using the WP 7.0 AI Client",
+  "private": true,
+  "scripts": {
+    "env:start": "wp-env start",
+    "env:stop": "wp-env stop",
+    "env:clean": "wp-env clean all && wp-env start"
+  },
+  "devDependencies": {
+    "@wordpress/env": "^10.0.0"
+  }
+}
